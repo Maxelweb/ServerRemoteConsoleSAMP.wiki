@@ -1,3 +1,1 @@
-
-***
-Developed by **Maxel** 
+Developed by **Maxel** for SA-MP
