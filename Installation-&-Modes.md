@@ -11,7 +11,10 @@ Modes | Description | Requirements
 ***
 
 (1) = Web server
+
 (2) SA-MP server on Ubuntu or Debian
+
 (3) RCON password
+
 (4) SSH access to samp-server directory
 
