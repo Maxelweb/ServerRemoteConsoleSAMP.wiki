@@ -2,6 +2,8 @@
 ### Second release - Version 1.1
 
 [CLICK HERE TO SEE THE ALBUM](https://imgur.com/a/bciaVQn "Go to imgur to see the album")
+
+
 The album of the version 1.1 is hosted on imgur.
 
 
