@@ -1,1 +1,1 @@
-![logo](https://i.imgur.com/gfzshsv.png) Developed by **[Maxel](https://marianosciacco.it)** for [SA-MP](http://sa-mp.com)
+Developed by **[Maxel](https://marianosciacco.it)** for [SA-MP](http://sa-mp.com) - 2018
