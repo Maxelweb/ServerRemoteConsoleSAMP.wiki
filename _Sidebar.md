@@ -5,5 +5,5 @@
 * [Requirements](Requirements)
 * [Installation](Installation)
 * [FAQs](FAQ)
-* [AU Configuration File](Configuration-File)
+* [Configuration File](Configuration-File)
 * [Credits](Credits)
