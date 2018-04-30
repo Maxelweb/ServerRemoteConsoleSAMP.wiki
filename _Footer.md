@@ -1,1 +1,1 @@
-Developed by **Maxel** for SA-MP
+![logo](https://i.imgur.com/gfzshsv.png) Developed by **[Maxel](https://marianosciacco.it)** for [SA-MP](http://sa-mp.com)
