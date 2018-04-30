@@ -11,10 +11,16 @@ This web application written in PHP is a simple remote console to manage players
 Finally, the installation is fully based on a Web Installer and it is easy to configure.
 
 
-* [Features](https://github.com/Maxelweb/ServerRemoteConsoleSAMP/wiki/Features)
-* [Gallery](https://github.com/Maxelweb/ServerRemoteConsoleSAMP/wiki/Gallery)
-* [Requirements](https://github.com/Maxelweb/ServerRemoteConsoleSAMP/wiki/Requirements)
-* [Installation](https://github.com/Maxelweb/ServerRemoteConsoleSAMP/wiki/Installation)
-* [FAQs](https://github.com/Maxelweb/ServerRemoteConsoleSAMP/wiki/FAQ)
-* [Configuration File](https://github.com/Maxelweb/ServerRemoteConsoleSAMP/wiki/Edit-Configuration-File)
-* [Credits](https://github.com/Maxelweb/ServerRemoteConsoleSAMP/wiki/Credits)
+* [Features](Features)
+* [Gallery](Gallery)
+* [Requirements](Requirements)
+* [Installation](Installation)
+* [FAQs](FAQ)
+* [Configuration File](Edit-Configuration-File)
+* [Credits](Credits)
+
+
+## Old Releases Documentation
+
+* [1.0 Documentation]([1.0]-Documentation)
+
