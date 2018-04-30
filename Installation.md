@@ -9,5 +9,5 @@ The installation process is pretty easy.
 6. And you're ... __done__!
 
 
-> If you get any type of error, please feel free to report the issues on the github project or in the official thread (sa-mp forum).
+> If you get any type of error, please feel free to report issues in the github project or in the official thread (sa-mp forum).
 
