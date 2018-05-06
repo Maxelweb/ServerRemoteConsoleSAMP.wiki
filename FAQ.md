@@ -14,5 +14,5 @@ ___
 - **A:** Make sure you inserted the correct RCON password. If not, restart the installation process.
 ___
 - **Q:** I've just clicked "Activate Block Mode". What is that and how do I reactivate my console?
-- **A:** The Emergency Block Mode is a simple features that preserves your board from intruders access. To quickly fix a password theft, the mode is perfect. Meanwhile, guests will enjoy a minigame untill you remove the ```emergency.lock``` file from your website root folder and the console will restart immediatly. Make sure to change your SRC password by restarting the installation process.
+- **A:** The Emergency Block Mode is a simple feature that preserves your board from intruders' access. In facts, the console will be unreachable and any access will be blocked. Meanwhile, guests will enjoy a minigame untill you remove the ```emergency.lock``` file from your website root folder and the console will restart immediatly. Make sure to change your SRC password by restarting the installation process.
 
