@@ -32,7 +32,7 @@ Match User your_username Address your_server_ip_address
     PasswordAuthentication yes
 ```
 
-4. Finally type `sudo service ssh restart`. If it doesn't print anything, **you finished**!
+4. Finally type `$ sudo service ssh restart`. If it doesn't print anything, **you finished**!
 Otherwise, in case of error re-edit the file and restart the process again. 
 
 > This rule will allow your server to **accept a normal SSH authentication from a specific user with the matching IP**. Due to **static IP addresses** for web hostings, it is pretty simple to add this rule just once.
