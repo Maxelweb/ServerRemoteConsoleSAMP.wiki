@@ -37,4 +37,4 @@ Otherwise, in case of error re-edit the file and restart the process again.
 
 > This rule will allow your server to **accept a normal SSH authentication from a specific user with the matching IP**. Due to **static IP addresses** for web hostings, it is pretty simple to add this rule just once.
 
-
+> **Warning:** make sure to use the correct IP and **not** IP's from Cloudflare or masked IP.
