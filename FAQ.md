@@ -26,7 +26,7 @@ PasswordAuthentication no
 PubkeyAuthentication yes
 RSAAuthentication yes
 ```
-If your configuration matches, at the end of the file, after all the global settings, add this part:
+If your configuration matches, at the end of the file (after all the global settings) add this part:
 ```
 Match User your_username Address your_server_ip_address
     PasswordAuthentication yes
